@@ -1,3 +1,5 @@
+
+
 # JIRA properties labeler on Pull Request
 
 This action adds JIRA issue properties as labels in your Pull Request.
@@ -21,7 +23,7 @@ jobs:
     name: Label Pull Request with Jira properties
     steps:
       - name: Label with JIRA issue properties
-        uses: xserrat/pr-jira-properties-labeler@v1.0.0
+        uses: xserrat/pr-jira-properties-labeler@v1.0.1
         with:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           JIRA_ENCODED_TOKEN: ${{ secrets.JIRA_ENCODED_TOKEN }}
